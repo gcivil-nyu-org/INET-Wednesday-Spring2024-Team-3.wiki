@@ -31,6 +31,7 @@ Administrators ensure that the platform operates smoothly and maintains a safe e
 * As a user, I should be able to create my user account
 
 ## Search and Browse Traffic and Fare Info - Riders and Drivers
+
 Users can search traffic and fare by using filters. For example, they can input their starting point and destination to find the estimated time taking and fare costs. Users can browse detailed route information. It displays some basic information including miles, route, pick up time, different fares based on ride sharing apps or yellow cab, and so on.
 
 * As a rider or driver, I want to be able to search for route information quickly and easily by providing the trip or other criteria.
