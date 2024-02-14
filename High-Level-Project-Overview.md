@@ -28,11 +28,6 @@ Administrators ensure that the platform operates smoothly and maintains a safe e
 
 ## Search and Browse traffic and fare info - riders and drivers
 
-## User Profile Creation - Riders, Drivers, Admins
-
-## User Authentication - Administrator, riders, drivers
-
-
-## User Management - Administrator
+## User to User Interactions
 
 ## Moderate posts - Administrator
