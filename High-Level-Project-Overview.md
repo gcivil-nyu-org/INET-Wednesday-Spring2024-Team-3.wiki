@@ -32,6 +32,12 @@ Administrators ensure that the platform operates smoothly and maintains a safe e
 
 ## User Authentication - Administrator, riders, drivers
 
+* As an administrator, I should be able to two-factor authentication to ensure access to the admin dashboard and sensitive user data.
+* As an administrator, I should be able to have the ability to set and enforce password policies for all users.
+* As a rider, I want to sign up and log in using my username and password to access the platform easily.
+* As a rider or a driver, I should be able to recover the account securely if I forget the password or suspect unauthorized access.
+* As a driver, I should be able to use two-factor authentication to prevent unauthorized access, since the account contains sensitive information about the driver.
+
 ## User Management - Administrator
 
 ## Moderate posts - Administrator
