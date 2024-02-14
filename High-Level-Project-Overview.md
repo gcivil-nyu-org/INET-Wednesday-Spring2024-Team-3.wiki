@@ -33,7 +33,7 @@ Administrators ensure that the platform operates smoothly and maintains a safe e
 ## Search and Browse Traffic and Fare Info - Riders and Drivers
 
 ## Access and Interact with Bulletin Board -  Riders, Drivers, Admin
-
+Be able to see user content on the bulletin board. Users should also be able to comment, reply to comments, and like comments. Admins will be able to delete or modify comments.
 ## User to User Interactions
 * As a user, I should be able to view the public profile of other users.
 * As a user, I should be able to send friend requests and accept/decline friend requests
@@ -42,3 +42,8 @@ Administrators ensure that the platform operates smoothly and maintains a safe e
 * As a user, I should be able to follow other users
 
 ## Moderate posts - Administrator
+Admins are able to remove any posts/comments/replies.
+
+* As an admin, if someone is continually publishing spam to any page by leaving abusive comments and/or posts, the admin can use one of the several ways to prevent them from seeing or engaging with the page entirely.
+
+* As an admin, I should be able to decide whether users have the ability to post on a specific page.
