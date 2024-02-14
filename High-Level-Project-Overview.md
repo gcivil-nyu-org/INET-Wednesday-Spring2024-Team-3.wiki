@@ -20,3 +20,18 @@ Both riders and drivers gain access to personalized profiles, allowing them to s
 Administrators ensure that the platform operates smoothly and maintains a safe environment for all users. Admins have access to moderate the community forum with the responsibility of overseeing discussions, deleting comments, and highlighting contributions that may provide value to users. Admins are also tasked with user account management, including the ability to create, delete, and modify accounts. The level of control provided to admins is to ensure that the user base remains legitimate and trustworthy. 
 
 
+# Epics
+
+## Account Registration & Management- riders and drivers
+
+## Access and interact with Bulletin Board -  Riders, Drivers, Admin
+
+## Search and Browse traffic and fare info - riders and drivers
+
+## User Profile Creation - Riders, Drivers, Admins
+
+## User Authentication - Administrator, riders, drivers
+
+## User Management - Administrator
+
+## Moderate posts - Administrator
