@@ -22,11 +22,11 @@ Administrators ensure that the platform operates smoothly and maintains a safe e
 
 # Epics
 
-## Account Registration & Management- riders and drivers
+## Account Registration & Management- Riders and Drivers
 
-## Access and interact with Bulletin Board -  Riders, Drivers, Admin
+## Search and Browse Traffic and Fare Info - Riders and Drivers
 
-## Search and Browse traffic and fare info - riders and drivers
+## Access and Interact with Bulletin Board -  Riders, Drivers, Admin
 
 ## User to User Interactions
 
