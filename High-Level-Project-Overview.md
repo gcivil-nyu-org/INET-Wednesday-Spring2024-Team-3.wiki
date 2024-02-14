@@ -35,6 +35,7 @@ Administrators ensure that the platform operates smoothly and maintains a safe e
 Users can search traffic and fare by using filters. For example, they can input their starting point and destination to find the estimated time taking and fare costs. Users can browse detailed route information. It displays some basic information including miles, route, pick up time, different fares based on ride sharing apps or yellow cab, and so on.
 
 * As a rider or driver, I want to be able to search for route information quickly and easily by providing the trip or other criteria.
+* As a rider or driver, I want to be able to browse historical ride data and trends across NYC
 
 ## Access and Interact with Bulletin Board -  Riders, Drivers, Admin
 Be able to see user content on the bulletin board. Users should also be able to comment, reply to comments, and like comments. Admins will be able to delete or modify comments.
