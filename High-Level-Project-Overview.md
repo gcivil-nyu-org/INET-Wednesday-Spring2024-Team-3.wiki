@@ -38,7 +38,7 @@ Users can search traffic and fare by using filters. For example, they can input 
 * As a rider or driver, I want to be able to browse historical ride data and trends across NYC
 
 ## Access and Interact with Bulletin Board -  Riders, Drivers, Admin
-* Be able to see user content on the bulletin board. Users should also be able to comment, reply to comments, and like comments. Admins will be able to delete or modify comments.
+Be able to see user content on the bulletin board. Users should also be able to comment, reply to comments, and like comments. Admins will be able to delete or modify comments.
 * Users should be able to search for specific posts.
 * Users should be able to save their favorite posts.
 ## User to User Interactions
