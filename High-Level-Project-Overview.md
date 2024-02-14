@@ -23,11 +23,22 @@ Administrators ensure that the platform operates smoothly and maintains a safe e
 # Epics
 
 ## Account Registration & Management- Riders and Drivers
+* As I user, I should be able to change my email and phone number
+* As a user I should be able to choose my role as driver or rider
+* As a user, I should be able to login/logout
+* As a user, I should be able to change/recover my password
+* As a user, I should be able to delete my account
+* As a user, I should be able to create my user account
 
 ## Search and Browse Traffic and Fare Info - Riders and Drivers
 
 ## Access and Interact with Bulletin Board -  Riders, Drivers, Admin
 
 ## User to User Interactions
+* As a user, I should be able to view the public profile of other users.
+* As a user, I should be able to send friend requests and accept/decline friend requests
+* As a user, I should be able to block other users
+* As a user, I should be able to message other users if I am friends with them or they allow messages from non-friends
+* As a user, I should be able to follow other users
 
 ## Moderate posts - Administrator
