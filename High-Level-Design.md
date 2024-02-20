@@ -7,5 +7,11 @@
 # Search and Browse Fare Information
 ![image](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-3/assets/144968774/dc577c02-708b-489c-a2ce-ce2f61062897)
 
+## User Registration and Login Flow
 
-# Post and Comment in Forum
+1. Unregistered users start at the client-side registration page, where they enter their details and submit them.
+2. The server-side check validates the submitted details:
+   - If an account with the provided details already exists, an error is returned.
+   - If not, users are registered, and a confirmation email is sent.
+3. Registered users proceed to the client-side login page, where their credentials are validated again.
+4. Upon successful validation, user data is inserted into the database (DB), completing the registration and login process.
