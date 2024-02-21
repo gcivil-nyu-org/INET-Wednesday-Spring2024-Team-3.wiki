@@ -18,3 +18,6 @@
 # Search and Browse Fare Information
 ![image](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-3/assets/144968774/c113fe54-e3ea-4593-bbc6-d76338f2b5d4)
 
+# Access and Interact with Bulletin Board
+![bolletin board](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-3/assets/91577799/837cc5bf-cd9e-45aa-b9dc-c68f2cc8abc9)
+
