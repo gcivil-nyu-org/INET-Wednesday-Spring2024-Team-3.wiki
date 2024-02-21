@@ -12,6 +12,7 @@
 
 
 # Personal Profile
+![blank_diagram_720](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-3/assets/95837786/caab71e7-c80b-4360-8cff-6ac0975bfdb7)
 
 
 # Search and Browse Fare Information
